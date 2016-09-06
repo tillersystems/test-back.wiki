@@ -7,9 +7,9 @@ ps: you're on a git, don't forget it ;)
 
 ## Where should I write my code ?
 ```
-    //src/AppBundle/Controller/DefaultController
+    //src/AppBundle/Controller/Test2Controller
     
-    public function indexAction(Request $request)
+    public function test2Action(Request $request)
     {
         $list1 = $request->request->get('list1');
         $list2 = $request->request->get('list2');
@@ -29,6 +29,6 @@ ps: you're on a git, don't forget it ;)
 
 ## How can I test my code ?
 ```bash
-$ curl -H "Content-Type: application/json" -X POST -d '{ "list1": ["a", "b", "c"], "list2": [1, 2, 3] }' test.local
+$ curl -H "Content-Type: application/json" -X POST -d '{ "list1": ["a", "b", "c"], "list2": [1, 2, 3] }' test.local/test2
 ["a",1,"b",2,"c",3]
 ```
