@@ -31,5 +31,5 @@ Write a webservice that compute the sum of the numbers in a given list using a f
 ## How can I test my code ?
 ```bash
 $ curl -H "Content-Type: application/json" -X POST -d '{ "list":  [1, 2, 3] }' test.local/test1
-["a",1,"b",2,"c",3]
+{"forLoop":6,"foreachLoop":6,"whileLoop":6,"recursion":6}
 ```
