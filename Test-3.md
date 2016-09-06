@@ -3,18 +3,28 @@
 ## What should I do ?
 
 Let's A be a matrix
+```
 A = [ 2  3  2  1 ]
     [ 5  2  3  1 ]
     [ 1  2  2  1 ]
 width = 4
 heigh = 3
- 
+```
+
 You can move RIGTH or DOWN.
 You cannot move UP or LEFT. 
 
 Write a webservice that calculate the highest path sum in a matrix
 following this rule (move only RIGTH or DOWN)
 
+In this exemple : 
+```
+[*2  3  2  1 ]
+[*5 *2 *3  1 ]
+[ 1  2 *2 *1 ] 
+
+=> 2 + 5 + 2 + 3 + 2 + 1 = 15
+```
 ## Where should I write my code ?
 ```php
     //src/AppBundle/Controller/Test3Controller
