@@ -17,7 +17,7 @@ You cannot move UP or LEFT.
 Write a webservice that calculate the highest path sum in a matrix
 following this rule (move only RIGTH or DOWN)
 
-In this exemple : 
+In this exemple, the highest path is : 
 ```
 [*2  3  2  1 ]
 [*5 *2 *3  1 ]
