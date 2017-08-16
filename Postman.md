@@ -1,10 +1,17 @@
 # Postman
 
+Add this line in your host file
+```
+127.0.0.1	test.local
+```
+
+Import this file into postman
+
 ```json
 {
 	"variables": [],
 	"info": {
-		"name": "00 - Test Tiller",
+		"name": "Test Tiller",
 		"_postman_id": "71599c7b-1b3e-69f2-a66e-0efc43d44f38",
 		"description": "",
 		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
