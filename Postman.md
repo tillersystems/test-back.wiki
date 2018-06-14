@@ -1,10 +1,5 @@
 # Postman
 
-Add this line in your host file
-```
-127.0.0.1	test.local
-```
-
 Import this file into postman
 
 ```json
@@ -20,7 +15,7 @@ Import this file into postman
 		{
 			"name": "test1",
 			"request": {
-				"url": "test.local/test1",
+				"url": "localhost:8081/test1",
 				"method": "POST",
 				"header": [
 					{
@@ -40,7 +35,7 @@ Import this file into postman
 		{
 			"name": "test2",
 			"request": {
-				"url": "test.local/test2",
+				"url": "localhost:8081/test2",
 				"method": "POST",
 				"header": [
 					{
@@ -60,7 +55,7 @@ Import this file into postman
 		{
 			"name": "test3",
 			"request": {
-				"url": "test.local/test3",
+				"url": "localhost:8081/test3",
 				"method": "POST",
 				"header": [
 					{
@@ -80,7 +75,7 @@ Import this file into postman
 		{
 			"name": "test4",
 			"request": {
-				"url": "test.local/test4",
+				"url": "localhost:8081/test4",
 				"method": "POST",
 				"header": [
 					{
@@ -100,7 +95,7 @@ Import this file into postman
 		{
 			"name": "test5",
 			"request": {
-				"url": "test.local/test5",
+				"url": "localhost:8081/test5",
 				"method": "POST",
 				"header": [
 					{
@@ -120,7 +115,7 @@ Import this file into postman
 		{
 			"name": "test6",
 			"request": {
-				"url": "test.local/test6",
+				"url": "localhost:8081/test6",
 				"method": "POST",
 				"header": [
 					{
